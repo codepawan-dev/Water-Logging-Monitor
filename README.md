@@ -1,11 +1,12 @@
 # Water-Logging-Monitor
 Smart monitoring of Urban water logging risks
-run
+
+## Install dependiencies
 ```sh
 npm install express mongoose body-parser express-session axios dotenv
 
 ```
-
+## To run
 ```sh
-node server
+node server.js
 ```
