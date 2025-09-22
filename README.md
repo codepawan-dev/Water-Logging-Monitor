@@ -5,3 +5,7 @@ run
 npm install express mongoose body-parser express-session axios dotenv
 
 ```
+
+```sh
+node server
+```
